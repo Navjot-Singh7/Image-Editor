@@ -45,8 +45,8 @@ A **full-featured image editor** built with Python, Tkinter, and CustomTkinter, 
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Navjot-Singh7/imagecut-editor.git
-cd imagecut-editor
+git clone https://github.com/Navjot-Singh7/Image-Editor.git
+cd Image-Editor
 ```
 
 1. Install dependencies
