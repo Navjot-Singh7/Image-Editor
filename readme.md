@@ -135,5 +135,3 @@ Navjot Singh - Passionate Python developer who proves that constraints breed cre
 ---
 
 Proof that great software knows no platform boundaries - Built with 💻📱 (literally!)
-
-```
